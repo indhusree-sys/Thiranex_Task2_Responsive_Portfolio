@@ -1,0 +1,37 @@
+# THIRANEX – INTERNSHIP TASK 2
+
+## Project Title
+Advanced CSS3 & Responsive Architecture
+
+## Objective
+To enhance a portfolio website using advanced CSS3 techniques and responsive design principles.
+
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+- CSS Grid
+- Flexbox
+- Media Queries
+- CSS Variables
+
+## Features Implemented
+1. Responsive layout for mobile, tablet, and desktop screens.
+2. CSS Grid for page layout.
+3. Flexbox for navigation alignment.
+4. CSS variables for consistent styling.
+5. Light and Dark Mode toggle.
+6. Responsive media queries for different screen sizes.
+7. Hover effects and improved user interface.
+
+## Testing
+The website was tested at the following screen sizes:
+- Mobile: 375 × 812
+- Tablet: 768 × 1024
+- Desktop: 1440 × 900
+
+## Screenshots
+Screenshots of mobile, tablet, and desktop responsive layouts are included in the Task2_Screenshots folder.
+
+## Conclusion
+This task helped me understand advanced CSS3 concepts and implement responsive web design for different devices.
